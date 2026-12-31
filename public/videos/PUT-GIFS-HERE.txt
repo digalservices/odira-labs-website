@@ -1,0 +1,5 @@
+Put your GIF files in this folder.
+
+Names: home.gif, drone.gif, erp.gif, iot.gif, safety.gif, industries.gif, about.gif, contact.gif
+
+Keep each GIF about 3 to 5 MB.
